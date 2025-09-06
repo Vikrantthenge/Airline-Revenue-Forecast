@@ -29,6 +29,22 @@ with col1:
 with col2:
     st.markdown("<div class='typing-header'>RevOpt: Revenue Forecasting & Scenario Simulator</div>", unsafe_allow_html=True)
 
+# 📘 App Overview
+st.markdown("""
+###  ✈️  Overview
+
+RevOpt is a Python-powered dashboard built for airline finance teams to simulate revenue under dynamic cost conditions.  
+It combines time-series forecasting (Prophet) with interactive scenario modeling to support strategic decisions around ticket pricing, load factor, and fuel cost.
+
+**Key Features:**
+- 📈 Revenue forecasting using historical data and Prophet  
+- 🎛️ Scenario simulator with real-time KPI updates  
+- 📊 Visual insights including profit margin trends, route-level revenue, and cost breakdowns  
+- 🧠 Executive summary block for strategic planning  
+- 💼 Recruiter-facing polish with branded UI, QR badges, and resume integration
+""")
+
+
 # 📘 Intro
 st.markdown("""
 This dashboard helps **airline finance teams** simulate revenue under dynamic cost conditions.  
